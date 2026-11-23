@@ -1,0 +1,1 @@
+Esta carpeta contiene los archivos originales obtenidos de fuentes oficiales mediante procedimientos de extracción programática. La procedencia y reproducibilidad de los archivos se encuentran en proceso de validación.
