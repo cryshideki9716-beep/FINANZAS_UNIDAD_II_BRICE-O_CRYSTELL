@@ -1,0 +1,15 @@
+2026-11-23T02:39:38.689920+00:00 | API JSON procesada: fechas comunes válidas=1480
+2026-11-23T02:39:38.915394+00:00 | HTML SBS inspeccionados: archivos=2, fechas=1, incidencias=1; acreditar origen pendiente
+2026-11-23T02:39:38.917522+00:00 | 0 reportes SBS de bonos aceptados; errores=0
+2026-11-23T02:39:38.918283+00:00 | No hay datos suficientes para construir panel; no se fabrica salida
+2026-11-23T02:40:02.112317+00:00 | API JSON procesada: fechas comunes válidas=1480
+2026-11-23T02:40:02.297004+00:00 | HTML SBS inspeccionados: archivos=2, fechas=1, incidencias=1; acreditar origen pendiente
+2026-11-23T02:40:02.442632+00:00 | SBS bonos aceptados como datos de precios (clasificación ISIN pendiente): 803
+2026-11-23T02:40:02.451166+00:00 | Panel preliminar SIN Excel manuales: filas=0, fechas=0, meses=0/72, ISIN=0
+2026-11-23T02:40:31.608582+00:00 | API JSON procesada: fechas comunes válidas=1480
+2026-11-23T02:40:31.810976+00:00 | SBS bonos aceptados como datos de precios (clasificación ISIN pendiente): 803
+2026-11-23T02:40:34.284709+00:00 | API JSON procesada: fechas comunes válidas=1480
+2026-11-23T02:40:34.475402+00:00 | HTML SBS inspeccionados: archivos=2, fechas=1, incidencias=1; acreditar origen pendiente
+2026-11-23T02:40:34.630048+00:00 | SBS bonos aceptados como datos de precios (clasificación ISIN pendiente): 803
+2026-11-23T02:40:34.639581+00:00 | Panel preliminar SIN Excel manuales: filas=0, fechas=0, meses=0/72, ISIN=0
+2026-11-23T02:40:35.539691+00:00 | SIN RESULTADOS: las muestras de prueba no tienen fechas comunes para formar panel. No se fabrican tablas.
