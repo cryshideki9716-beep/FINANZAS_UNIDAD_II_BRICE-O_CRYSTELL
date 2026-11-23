@@ -1,0 +1,1 @@
+Esta carpeta contendrá las tablas, gráficos y resultados del análisis econométrico generados automáticamente mediante el script 04_analisis.py. Los resultados definitivos se incorporarán después de validar la base procesada.
