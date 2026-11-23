@@ -1,0 +1,1 @@
+Esta carpeta contendrá la base de datos financiera procesada mediante Python, integrando las fuentes oficiales BCRP y SBS. La base definitiva se incorporará después de verificar la limpieza, las variables y la reproducibilidad de la extracción automatizada.
