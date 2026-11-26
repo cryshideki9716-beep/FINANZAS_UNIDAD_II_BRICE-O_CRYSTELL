@@ -1,4 +1,4 @@
-# FINANZAS UNIDAD II — Tema 93
+﻿# FINANZAS UNIDAD II — Tema 93
 
 **Financiamiento bancario frente al mercado de capitales en el Perú (2020–2025)**
 
@@ -17,6 +17,8 @@
 - `FINANZAS_UNIDAD_II_COLAB_MODELO_PRINCIPAL.ipynb`: cuaderno autocontenido verificado en Colab.
 - `.env.example`, `requirements.txt`, `log_ejecucion.txt`: archivos adicionales requeridos.
 
+- `codigo/05_exportar_excel.py`: genera una hoja Excel con 1,081 registros, 17 ISIN, 72 meses y 10 columnas.
+
 ## Ejecutar en Visual Studio Code
 Desde la raíz del proyecto, usar:
 
@@ -29,6 +31,15 @@ Se espera: 1,081 ISIN-mes, 17 ISIN, serie 72 meses, regresión 70 meses, R² aju
 
 **No volver a ejecutar 01, 02 ni 03 de inmediato**: conservamos las fuentes y el panel ya validados numéricamente; una extracción nueva podría cambiar el estado de los datos y no es necesaria para verificar 04. Para exigir reproducibilidad **de extremo a extremo** desde crudos debe comprobarse y ajustarse la correspondencia entre los scripts 02/03 y el panel reconstruido.
 
+## Exportación y reproducibilidad
+
+- El script `codigo/05_exportar_excel.py` genera `datos_procesados/base_datos_finanzas_ii_PRELIMINAR.xlsx` automáticamente.
+- Los 72 archivos XLSX de la SBS y sus evidencias se conservan localmente en `salidas/descargas_nuevas_bonos_sbs/` y en la carpeta de prueba de enero de 2020.
+- Los archivos XLSX originales SBS no se publicaron en GitHub.
+- Se comprobó la ejecución de `codigo/04_analisis.py` desde la copia del repositorio: 70 observaciones y R² ajustado del modelo B de 0.629217.
+- El cuaderno Google Colab reproduce los resultados econométricos principales.
+- La reproducción completa desde los XLSX originales requiere disponer de las descargas y evidencias locales.
+- La clasificación documental individual de los 17 ISIN continúa pendiente.
 ## Google Colab
 Subir el `.ipynb` a Colab y usar «Entorno de ejecución → Ejecutar todo». El cuaderno reproduce el modelo principal de forma autónoma.
 
@@ -39,5 +50,17 @@ Subir el `.ipynb` a Colab y usar «Entorno de ejecución → Ejecutar todo». El
 - Añadir al README definitivo nombres/matrícula y versiones de bibliotecas según la consigna; evitar publicar identificadores sensibles fuera de un repositorio privado.
 - En el artículo, cada fuente debe sustentar al menos una tabla o figura.
 
+## Entorno utilizado en la verificación
+
+- Python: 3.14.0
+- pandas: 3.0.6
+- NumPy: 2.5.3
+- Matplotlib: 3.11.2
+- statsmodels: 0.15.0
+- XlsxWriter: 3.3.4
+
+Estas versiones corresponden al entorno local comprobado. Para instalar las dependencias del proyecto, consultar `requirements.txt`.
 ## Limitaciones
 No causalidad; tres emisores de un solo sector; estimación en diferencias; heterocedasticidad con errores HAC; pruebas de integración no concluyentes para ciertas series; evidencia histórica individual de ISIN pendiente.
+
+
