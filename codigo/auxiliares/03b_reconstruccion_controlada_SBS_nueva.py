@@ -1,4 +1,4 @@
-﻿# FINANZAS I - UNIDAD II - TEMA 93
+# FINANZAS I - UNIDAD II - TEMA 93
 # Reconstrucción PROVISIONAL desde las 72 DESCARGAS NUEVAS programáticas SBS.
 # No descarga datos, no sobrescribe ningún original y no ejecuta regresiones.
 # Requiere 02g_consolidar_evidencias_SBS_72_meses.py, 06_validacion_1000_bonos.py,
@@ -23,7 +23,7 @@ RAIZ = Path(__file__).resolve().parents[2]
 CODIGO = RAIZ / 'codigo' / 'auxiliares'
 PROCESADOS = RAIZ / 'datos_procesados'
 SALIDAS = RAIZ / 'salidas'
-DESTINO = SALIDAS / 'reconstruccion_verificacion_SBS_NO_FINAL'
+DESTINO = SALIDAS / 'reconstruccion_nueva_SBS_NO_FINAL'
 COLS = ['Y_tir','X1_tasa_corporativa_largo_plazo','X2_plazo','X3_bono_soberano','X4_tasa_referencia']
 
 
@@ -187,6 +187,9 @@ def main():
                 continue  # duplicado exacto, dejando registrado n único
             vistas[fecha]=(tir,plazo)
         emisor = bonos[isin][0]
+        # Nombre consolidado para el panel; no sustituye el historial legal.
+        if isin.startswith("PEP70101M"):
+            emisor = "ENEL DISTRIBUCIÓN / PLUZ ENERGÍA"
         panel.append({'mes':mes,'ISIN':isin,'emisor_documentado':emisor,
                       'Y_tir':media([a for a,b in vistas.values()]),
                       'X2_plazo':media([b for a,b in vistas.values()]),
@@ -284,4 +287,3 @@ def main():
 
 if __name__=='__main__':
     main()
-

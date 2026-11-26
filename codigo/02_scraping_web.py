@@ -1,3 +1,7 @@
+# Brice?o Le?n Crystell Hideki
+# Matr?cula: 2024200485D
+# Tema 93: Financiamiento bancario frente al mercado de capitales
+# Fecha de extracci?n: consultar log_ejecucion.txt (UTC)
 # FINANZAS I - UNIDAD II - TEMA 93
 # 02_scraping_web.py - SBS vector de precios (2020-2025)
 # Integración de los scripts 02e, 02f y 02g proporcionados por el proyecto.
@@ -54,6 +58,8 @@ def meses(desde: str, cantidad: int) -> list[str]:
         raise ValueError('Mes inválido: use AAAA-MM dentro de 2020-2025')
     if not 1 <= cantidad <= 3:
         raise ValueError('Por seguridad, solo se admiten de 1 a 3 meses por ejecución')
+    if not FECHA_INICIO[:7] <= desde <= FECHA_CORTE[:7]:
+        raise ValueError('Mes fuera del periodo declarado')
     y, m = map(int, desde.split('-'))
     result = []
     for _ in range(cantidad):
@@ -349,6 +355,9 @@ async def ejecutar(lista: list[str]) -> None:
 
 # Auditoría local de procedencia de los 72 meses: reutiliza la lógica de 02g.
 from urllib.parse import urlparse
+
+FECHA_INICIO = "2020-01-01"
+FECHA_CORTE = "2025-12-31"
 URL_OFICIAL = URL
 
 def sha256_archivo(ruta: Path) -> str:

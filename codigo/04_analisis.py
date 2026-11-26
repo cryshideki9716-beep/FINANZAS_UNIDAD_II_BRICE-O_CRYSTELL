@@ -1,3 +1,7 @@
+# Brice?o Le?n Crystell Hideki
+# Matr?cula: 2024200485D
+# Tema 93: Financiamiento bancario frente al mercado de capitales
+# Fecha de extracci?n: consultar log_ejecucion.txt (UTC)
 """FINANZAS UNIDAD II — ejecución integrada y trazable.
 
 Desde raíz FINANZAS_UNIDAD_II:
@@ -20,6 +24,9 @@ import matplotlib.pyplot as plt
 import statsmodels.api as sm
 from statsmodels.stats.diagnostic import het_breuschpagan, acorr_breusch_godfrey
 
+FECHA_INICIO = "2020-01-01"
+FECHA_CORTE = "2025-12-31"
+
 ROOT = Path(__file__).resolve().parents[1]
 RAW_NEW = ROOT/'salidas'/'reconstruccion_nueva_SBS_NO_FINAL'/'panel_17_isin_SBS_NUEVA_NO_FINAL.csv'
 RAW_HIST = ROOT/'datos_procesados'/'panel_17_ISIN_1000plus_PENDIENTE_ORIGEN_SBS.csv'
@@ -27,7 +34,7 @@ OUT = ROOT/'salidas'/'analisis_integrado_VERIFICACION'
 ISSUERS = ['ENEL DISTRIBUCIÓN / PLUZ ENERGÍA', 'ENGIE ENERGÍA PERÚ', 'LUZ DEL SUR']
 MACRO = ['X1_tasa_corporativa_largo_plazo', 'X3_bono_soberano','X4_tasa_referencia']
 EXOG = ['X1_tasa_corporativa_largo_plazo', 'X2_plazo', 'X3_bono_soberano', 'X4_tasa_referencia']
-MONTHS = pd.period_range('2020-01','2025-12',freq='M').astype(str).tolist()
+MONTHS = pd.period_range(FECHA_INICIO[:7], FECHA_CORTE[:7], freq='M').astype(str).tolist()
 
 def sha(path):
     h=hashlib.sha256()

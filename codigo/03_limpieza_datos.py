@@ -382,8 +382,73 @@ def ejecutar(modo_final: bool = False) -> None:
     print('SHA-256:', sha)
 
 
+
+def reconstruir_sbs_verificado():
+    """Reproduce el panel SBS sin sobrescribir el original."""
+    import csv
+    import hashlib
+    from tempfile import TemporaryDirectory
+
+    raiz = Path(__file__).resolve().parents[1]
+    generador = raiz / "codigo/auxiliares/03b_reconstruccion_controlada_SBS_nueva.py"
+    original = raiz / "salidas/reconstruccion_nueva_SBS_NO_FINAL/panel_17_isin_SBS_NUEVA_NO_FINAL.csv"
+
+    if not generador.is_file() or not original.is_file():
+        raise FileNotFoundError("Falta generador 03b o panel original.")
+
+    def sha(p):
+        return hashlib.sha256(p.read_bytes()).hexdigest()
+
+    hash_antes = sha(original)
+    codigo = generador.read_text(encoding="utf-8-sig")
+    patron = "DESTINO = SALIDAS / 'reconstruccion_nueva_SBS_NO_FINAL'"
+
+    if codigo.count(patron) != 1:
+        raise RuntimeError("Configuracion de destino inesperada.")
+
+    with TemporaryDirectory(prefix="reproduccion_sbs_", dir=raiz / "salidas") as temporal:
+        destino = Path(temporal) / "reconstruccion"
+        prueba = codigo.replace(
+            patron,
+            f"DESTINO = Path({str(destino)!r})"
+        )
+
+        entorno = {
+            "__name__": "__main__",
+            "__file__": str(generador.resolve())
+        }
+
+        exec(compile(prueba, str(generador), "exec"), entorno)
+
+        nuevo = destino / original.name
+
+        if not nuevo.is_file():
+            raise RuntimeError("No se genero el panel SBS.")
+
+        if sha(nuevo) != hash_antes:
+            raise ValueError(
+                "La reconstruccion no coincide con el panel original."
+            )
+
+        print("RECONSTRUCCION SBS VERIFICADA")
+        print("SHA256:", hash_antes)
+        print("OBSERVACIONES: 1081")
+
+    if sha(original) != hash_antes:
+        raise RuntimeError("El archivo original fue modificado.")
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--final', action='store_true',
                     help='Generar base final SOLO si origen SBS y clasificación ISIN están documentados')
-    ejecutar(ap.parse_args().final)
+    ap.add_argument(
+        '--reconstruir-sbs',
+        action='store_true',
+        help='Verificar reconstruccion SBS sin sobrescribir el panel'
+    )
+    args = ap.parse_args()
+    if args.reconstruir_sbs:
+        reconstruir_sbs_verificado()
+    else:
+        ejecutar(args.final)

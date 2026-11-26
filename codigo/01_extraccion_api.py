@@ -1,4 +1,3 @@
-
 # Briceño León Crystell Hideki
 # Matrícula: 2024200485D
 # Tema 93: Financiamiento bancario frente al mercado de capitales
