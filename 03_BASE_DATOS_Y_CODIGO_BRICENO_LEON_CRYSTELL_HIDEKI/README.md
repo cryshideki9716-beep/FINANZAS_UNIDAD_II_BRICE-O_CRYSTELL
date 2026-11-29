@@ -1,59 +1,216 @@
-# FINANZAS UNIDAD II — Tema 93
+﻿# FINANZAS I — UNIDAD II — TEMA 93
 
-**Financiamiento bancario frente al mercado de capitales en el Perú (2020–2025)**
+## Financiamiento bancario frente al mercado de capitales en el Perú, 2020–2025
 
-**Estado:** reproducción econométrica verificada; cierre documental de bonos aún pendiente. Esta carpeta NO implica certificación final de todos los ISIN.
+Universidad Nacional del Centro del Perú
+Facultad de Economía
+Finanzas I (055D) — Semestre 2026-II
+Autora: Crystell Hideki Briceño León
 
-## Estructura exigida
-- `codigo/01_extraccion_api.py`: origen API BCRPData, conserva respuestas crudas.
-- `codigo/02_scraping_web.py`: automatización y auditoría de las descargas de bonos de la SBS. Se verificaron 72 meses del período 2020–2025 mediante evidencias HTTP y SHA-256. Los scripts auxiliares se conservan en `codigo/auxiliares/`.
-- `codigo/03_limpieza_datos.py`: pipeline de limpieza histórica desde crudos. El control de clasificación documental aún impide declarar base FINAL. No usar `--final` sin evidencias verificadas.
-- `codigo/04_analisis.py`: **ejecutable ahora**, análisis principal en diferencias con ponderación igual de 3 emisores, coeficientes HAC, diagnóstico, gráficos y tablas. Prioriza el CSV de reconstrucción nueva.
-- `codigo/auxiliares/`: scripts históricos y controles conservados como respaldo, sin sobreescritura.
-- `datos_crudos/`: descargas originales SBS y JSON BCRP. No modificar.
-- `datos_procesados/`: datos macro y panel histórico, para contraste.
-- `salidas/`: panel SBS reconstruido y resultados analíticos.
-- `diccionario_variables.md`: definición, unidad, frecuencia y origen por variable.
-- `FINANZAS_UNIDAD_II_COLAB_MODELO_PRINCIPAL.ipynb`: cuaderno autocontenido verificado en Colab.
-- `.env.example`, `requirements.txt`, `log_ejecucion.txt`: archivos adicionales requeridos.
+## 1. Estado de la investigación
 
-## Ejecutar en Visual Studio Code
-Desde la raíz del proyecto, usar:
+Investigación académica con extracción automatizada, reconstrucción de datos, análisis econométrico y reproducción local verificada.
 
-```powershell
-python -m pip install -r requirements.txt
-python codigo/04_analisis.py
-```
+Actualización técnica: 29 de noviembre de 2026.
 
-Se espera: 1,081 ISIN-mes, 17 ISIN, serie 72 meses, regresión 70 meses, R² ajustado de modelo B ≈ 0.629217. Se generan tablas/gráficos en `salidas/analisis_integrado_VERIFICACION/`.
+La base conserva su condición provisional respecto de la certificación documental externa completa.
 
-**No volver a ejecutar 01, 02 ni 03 de inmediato**: conservamos las fuentes y el panel ya validados numéricamente; una extracción nueva podría cambiar el estado de los datos y no es necesaria para verificar 04. Para exigir reproducibilidad **de extremo a extremo** desde crudos debe comprobarse y ajustarse la correspondencia entre los scripts 02/03 y el panel reconstruido.
+## 2. Características de la base de datos
 
-## Google Colab
-Subir el `.ipynb` a Colab y usar «Entorno de ejecución → Ejecutar todo». El cuaderno reproduce el modelo principal de forma autónoma.
+- Periodo: enero de 2020 a diciembre de 2025.
+- Observaciones ISIN-mes: 1081.
+- Instrumentos: 17.
+- Emisores identificados: 4.
+- Cobertura temporal: 72 meses.
+- Columnas: 10.
+- Valores nulos: 0.
+- Duplicados ISIN-mes: 0.
+- Serie econométrica principal: 3 emisores.
+- Observaciones de regresión: 70.
+- R2 ajustado del modelo B: 0.629217.
 
-## GitHub y entrega
-- No publicar todavía datos originales potencialmente sujetos a derechos, datos personales, tokens ni documentos de fuentes sin revisar las condiciones de uso.
-- La carpeta puede conservarse **privada** y usarse como base de validación.
-- Mantener historial real de commits en las tres fechas solicitadas, sin falsear fechas. Los commits de repositorios diferentes no se acumulan automáticamente.
-- Añadir al README definitivo nombres/matrícula y versiones de bibliotecas según la consigna; evitar publicar identificadores sensibles fuera de un repositorio privado.
-- En el artículo, cada fuente debe sustentar al menos una tabla o figura.
+El CSV académico reproduce exactamente el contenido del panel reconstruido de referencia.
 
-## Limitaciones
-No causalidad; tres emisores de un solo sector; estimación en diferencias; heterocedasticidad con errores HAC; pruebas de integración no concluyentes para ciertas series; evidencia histórica individual de ISIN pendiente.
+## 3. Fuentes oficiales
 
-## Identificacion de entrega - Unidad II
+Banco Central de Reserva del Perú — BCRPData:
+- PN07804NM: tasa de crédito corporativo de largo plazo.
+- PD31893DD: rendimiento de bonos soberanos.
+- PD12301MD: tasa de referencia.
 
-- Estudiante: Briceño León Crystell Hideki
-- Matrícula: 2024200485D
-- Tema: 93
-- Período: enero de 2020 a diciembre de 2025
-- CSV procesado: datos_procesados/datos_procesados_2024200485D.csv
-- Observaciones: 1081
-- Columnas: 10
-- SHA-256: 046f1afbcb5ec4323c2ab81b0d1bfeee256b22821f285a4c4fdcb8bbd1d3f19f
-- GitHub: https://github.com/cryshideki9716-beep/FINANZAS_UNIDAD_II_BRICE-O_CRYSTELL.git
-- Reconstrucción: python codigo/03_limpieza_datos.py --reconstruir-sbs
-- Análisis: python codigo/04_analisis.py
+https://estadisticas.bcrp.gob.pe/estadisticas/series/api/
 
-La reconstrucción numérica está verificada; subsisten reservas documentales de clasificación por ISIN.
+Superintendencia de Banca, Seguros y AFP — SBS:
+Vector histórico de precios y valorizaciones de bonos.
+
+https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/VectorPrecios/ConsultaHistorica
+
+Fuentes documentales complementarias:
+SMV, BVL, CAVALI y documentos oficiales de los emisores.
+
+## 4. Variables de investigación
+
+- Y: rendimiento al vencimiento de los bonos corporativos.
+- X1: tasa bancaria de crédito corporativo de largo plazo.
+- X2: plazo restante del bono, expresado en años.
+- X3: rendimiento del bono soberano.
+- X4: tasa de referencia del BCRP.
+
+Las definiciones, unidades y frecuencias se documentan en diccionario_variables.md.
+
+## 5. Estructura del proyecto
+
+- codigo/01_extraccion_api.py: extracción automatizada BCRP.
+- codigo/02_scraping_web.py: extracción y auditoría SBS.
+- codigo/03_limpieza_datos.py: limpieza y reconstrucción.
+- codigo/04_analisis.py: análisis econométrico.
+- codigo/comun.py: funciones compartidas.
+- codigo/auxiliares/: controles y procedimientos históricos.
+- datos_crudos/: archivos originales.
+- datos_procesados/: bases procesadas.
+- salidas/: resultados y evidencias.
+- auditoria_cierre/: procedimientos de reproducción.
+- requirements.txt: dependencias.
+- diccionario_variables.md: documentación de variables.
+- log_ejecucion.txt: registro de ejecución.
+- .env.example: plantilla de configuración.
+
+## 6. Entorno de ejecución verificado
+
+Python 3.14.0
+
+Dependencias registradas:
+
+- html5lib==1.1
+- matplotlib==3.11.2
+- numpy==2.5.3
+- openpyxl==3.1.5
+- pandas==3.0.6
+- playwright==1.65.2
+- python-dotenv==1.2.4
+- requests==2.34.2
+- statsmodels==0.15.0
+
+La comprobación pip check no reportó dependencias incompatibles en el entorno utilizado.
+
+Instalación:
+
+    python -m pip install -r requirements.txt
+
+La prueba de un entorno completamente limpio constituye una comprobación adicional.
+
+## 7. Reproducción local
+
+Desde la raíz de la carpeta 3:
+
+    python auditoria_cierre/verificar_reproduccion.py
+
+La auditoría reconstruye y contrasta los datos utilizando los archivos originales archivados, en un entorno temporal.
+
+Resultado observado el 29/11/2026:
+
+    REPRODUCCION LOCAL OK
+
+Para ejecutar el análisis:
+
+    python codigo/04_analisis.py
+
+No es necesario descargar nuevamente los 72 meses para reproducir los resultados archivados.
+
+## 8. Demostración de extracción en vivo
+
+### API BCRP
+
+Prueba ejecutada satisfactoriamente el 29/11/2026:
+
+    python codigo/01_extraccion_api.py --solo PN07804NM --anio 2025
+
+Resultado:
+- 12 meses válidos.
+- Archivo JSON original guardado.
+- SHA-256 registrado.
+- Extracción API completada.
+
+### Web scraping SBS
+
+Prueba ejecutada satisfactoriamente el 29/11/2026 en una carpeta independiente.
+
+    python codigo/02_scraping_web.py --desde 2025-12 --cantidad 1 --condiciones-revisadas --autorizar-descarga-nueva
+
+Resultado:
+- Respuesta HTTP 200.
+- 3555 registros.
+- 22 fechas de valorización.
+- Archivo XLSX y evidencia JSON.
+- Manifiesto y SHA-256 registrados.
+
+Evidencias conservadas en salidas/DEMO_SBS_EN_VIVO/.
+
+Ejecutar una nueva demostración solamente en una copia independiente, después de revisar las condiciones de acceso. No sobrescribir archivos existentes ni forzar solicitudes ante restricciones.
+
+## 9. Validaciones realizadas
+
+- Auditoría de integridad de los 72 archivos SBS.
+- Reconstrucción de 1081 observaciones ISIN-mes.
+- Correspondencia entre el CSV académico y el panel de referencia.
+- Cotejo de 10 observaciones desde respaldos SBS y BCRP.
+- Contraste numérico de 50 valores de las variables del modelo.
+- Control de cobertura histórica de los 17 ISIN.
+- Control de vigencia diaria.
+- Sensibilidad a valorizaciones en feriados.
+- Contraste documental de emisores y vencimientos.
+- Reproducción econométrica local.
+- Pruebas de extracción automatizada en vivo.
+
+Evidencias complementarias:
+
+- salidas/COTEJO_10_OBSERVACIONES_RESPALDOS.csv
+- salidas/COBERTURA_HISTORICA_17_ISIN.csv
+- salidas/control_documental_17_isin_NO_FINAL/
+- salidas/control_11_cierre_documental_NO_FINAL/
+- salidas/control_12_sensibilidad_feriados_NO_FINAL/
+- salidas/DEMO_SBS_EN_VIVO/
+
+## 10. Metodología econométrica
+
+El modelo principal utiliza una serie mensual construida mediante ponderación igual de tres emisores del sector eléctrico: ENEL/PLUZ, ENGIE Energía Perú y Luz del Sur.
+
+La estimación utiliza primeras diferencias y errores estándar robustos HAC. El modelo B incorpora un rezago de la variable dependiente transformada.
+
+El panel contiene 1081 registros ISIN-mes, pero estos no equivalen a 1081 periodos macroeconómicos independientes.
+
+## 11. Google Colab
+
+El notebook FINANZAS_UNIDAD_II_COLAB_MODELO_PRINCIPAL.ipynb se conserva en el repositorio académico.
+
+Permite reproducir el modelo principal. Utilizar la opción Ejecutar todo de Google Colab.
+
+## 12. Limitaciones
+
+- Los resultados representan asociaciones estadísticas, no efectos causales.
+- La muestra principal corresponde a tres emisores del sector eléctrico.
+- Existe concentración de instrumentos en ENEL/PLUZ.
+- La inferencia HAC no elimina problemas de endogeneidad o no estacionariedad.
+- Las valorizaciones SBS no equivalen necesariamente a operaciones negociadas.
+- El cotejo de diez observaciones se realizó desde respaldos oficiales archivados.
+- Subsisten reservas sobre la certificación documental externa completa de los instrumentos.
+- La demostración de extracción en vivo no certifica retroactivamente el origen de las descargas antiguas.
+- La correspondencia individual de todas las tablas y figuras del artículo y los encabezados de todos los auxiliares requiere comprobación específica.
+
+Por estas razones se conserva la denominación NO_FINAL del panel de referencia.
+
+## 13. Repositorio académico
+
+https://github.com/cryshideki9716-beep/FINANZAS_UNIDAD_II_BRICE-O_CRYSTELL
+
+## 14. Dashboard interactivo
+
+https://cryshideki9716-beep.github.io/briceno-crystell-finanzas-research/dashboard.html
+
+## 15. Conservación y publicación
+
+Los archivos originales deben conservarse sin modificaciones.
+El historial de commits corresponde a fechas reales de trabajo.
+Antes de publicar, revisar datos personales, credenciales y permisos de redistribución de documentos y archivos de terceros.
+
+Proyecto académico — UNCP — Facultad de Economía — Finanzas I — Unidad II — 2026-II.

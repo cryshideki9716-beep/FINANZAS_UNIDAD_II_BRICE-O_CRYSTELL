@@ -1,0 +1,50 @@
+FINANZAS UNIDAD II – INFORME INTEGRADO DE CIERRE METODOLÓGICO (NO FINAL)
+Fecha: 26/11/2026
+Documentos revisados en esta consolidación: variantes_emisores_17_ISIN_NO_FINAL.csv y CONTRASTE_DOCUMENTAL_17_ISIN_NO_FINAL(1).txt.
+Alcance: integración de evidencias ya recopiladas; no es verificación externa nueva de los enlaces ni certificación contractual.
+
+1. RESUMEN EJECUTIVO
+La investigación incluye 17 ISIN y un panel provisional de 1.081 observaciones ISIN-mes para enero de 2020 a diciembre de 2025. Los controles previamente ejecutados informaron coincidencia numérica en las 1.081 observaciones para rendimiento Y, plazo X2 y número de cotizaciones; 72 archivos SBS se inventariaron mediante SHA-256. El cotejo de las 1.081 observaciones acredita reproducibilidad computacional bajo las reglas empleadas, NO verifica exhaustivamente la validez jurídica de los instrumentos ni su representatividad sectorial.
+El informe documental aportado registra concordancia de 17/17 ISIN y vencimientos con referencias públicas (14 Pluz, 3 BVL). Esta consolidación transcribe su estado, sin volver a verificar en línea cada documento.
+
+2. CONTINUIDAD DE DENOMINACIONES EN SBS
+La tabla de variantes incluye 28 filas correspondientes a 14 ISIN con dos denominaciones cada uno. Trece ISIN de ENEL/PLUZ muestran "Enel Distribuci" hasta 08/08/2024 y "Pluz Energía" desde 09/08/2024; el ISIN PEP70101M464, vencido en 2020, no aparece en esa tabla de variantes. El ISIN PEP23900M103 muestra "UNACEM S.A.A." hasta 07/06/2022 y "UNACEM CORP" desde 08/06/2022. Los bonos ENGIE y Luz del Sur tampoco aparecen en el archivo de variantes. Esas fechas indican la primera denominación observada por SBS, no la fecha jurídica necesariamente.
+La continuidad de código ISIN es un indicio de continuidad de instrumento, pero no prueba, por sí misma, quién asumió las obligaciones tras la reorganización ni el saldo vigente.
+
+3. INCIDENCIA PEP70101M670
+Referencia de vencimiento: 12/10/2024. En el control de octubre de 2024 se identificaron nueve filas con vencimiento 12/10/2024 y una fila fechada 14/10/2024 que informa vencimiento 14/10/2024. La reconstrucción numérica excluyó la fila adicional y reprodujo los 1.081 ISIN-mes. La causa contractual u operativa de la discrepancia no está acreditada; conservar ambas evidencias sin alterar los XLSX.
+
+4. UNACEM
+El informe fuente señala recompra parcial en 2021 y vencimiento de referencia de PEP23900M103: 08/03/2023. No asumir extinción total, cambio de cupón, ni nuevo vencimiento sin detalle de la recompra y de la reorganización. Se requiere evidencia sobre saldo en circulación, obligaciones y su impacto en las valorizaciones.
+
+5. MODELO Y PRUEBAS YA REALIZADAS (según resultados comunicados previamente)
+Serie principal provisional: 72 meses, media aritmética de tres emisores del sector eléctrico (ENEL/PLUZ, ENGIE, Luz del Sur), cada emisor con peso de 1/3. UNACEM permanece para sensibilidad, no en la serie balanceada principal. El panel de 1.081 observaciones no equivale a 1.081 fechas temporales independientes; X1, X3 y X4 tienen 72 periodos mensuales.
+Modelo B preliminar: 70 meses, R² ajustado 0.629217, sin feriados 0.636702; los términos X3, X4 y rezago de Y mantuvieron significancia al 5 %, mientras X1 y X2 no fueron significativos individualmente en ambos escenarios. Test Breusch-Pagan siguió significativo: heterocedasticidad; HAC(3) como corrección de errores estándar, no demostración de causalidad.
+El Control 12/13 registró 787 observaciones ISIN-día en fechas del calendario auditado, 39 meses con impacto y cambio absoluto máximo de 0.024666 puntos porcentuales en la serie principal ponderada por emisor; la exclusión es una simulación, no corrección definitiva. Diferenciar valorización SBS de transacción bursátil.
+
+6. DECISIONES METODOLÓGICAS
+- Mantener panel original sin cambios y modelo B como candidato principal PROVISIONAL.
+- Preservar serie sin fechas clasificadas como feriados como análisis de sensibilidad.
+- Mantener nombres históricos SBS y etiqueta armonizada de emisor, con nota sobre la fecha de cambio registrada.
+- No cambiar estados originales de "PENDIENTE_VALIDACION_INDIVIDUAL" de manera automática.
+- No incorporar la fila discordante de PEP70101M670 al panel sin soporte contractual.
+- No inferir conclusiones sobre todo el mercado de bonos corporativos peruanos a partir de tres emisores eléctricos.
+
+7. PENDIENTES DE CIERRE CIENTÍFICO
+A. Acreditar formalmente el alcance de cambio societario ENEL/PLUZ y reorganización UNACEM, en relación con la titularidad de obligaciones.
+B. Cerrar nota de recompra parcial y saldo de UNACEM en 2021.
+C. Identificar soporte contractual de fecha operativa 14/10/2024 del ISIN PEP70101M670, o mantener incidencia como limitación sin resolver.
+D. Dejar trazabilidad exacta de URL, fecha de consulta, página/sección y documento para cada ISIN, y revisar validez legal de calendario de feriados si se va a usar esa clasificación en el artículo.
+E. Revisar supuestos, especificación, causalidad y pertinencia de la muestra antes de describir resultados como definitivos.
+
+8. CONCLUSIÓN
+La reproducibilidad numérica del panel y la estabilidad de clasificación estadística ante el escenario sin feriados son fortalezas documentadas. La validación jurídica por instrumento y la representatividad de mercado permanecen limitaciones explícitas. Se puede empezar a redactar introducción, literatura, metodología y resultados preliminares, pero no etiquetar el trabajo como validación integral final ni como evidencia causal.
+
+FUENTES CONSIGNADAS EN EL INFORME APORTADO (NO REVALIDADAS EN ESTA CONSOLIDACIÓN)
+PLUZ: https://www.pluz.pe/content/dam/distribuidora-per%C3%BA-rebranding/documentos-pluz/inversionistas/entrega-de-bonos-y-otros-titulos/Bonos%20Corporativos%20Vigentes%20-%20Pluz%20Energia%20Per%C3%BA%20Enero%202025.pdf
+BVL: https://documents.bvl.com.pe/pubdif/infmen/202106c2.htm
+SMV: https://www.smv.gob.pe/ConsultasP8/temp/Hi%20Resultados%20Recompra%20de%20Bonos.pdf
+
+ARCHIVOS DE SALIDA
+CONTROL_16_MATRIZ_CONSOLIDADA_17_ISIN_NO_FINAL.csv
+INFORME_INTEGRADO_CIERRE_METODOLOGICO_NO_FINAL.txt

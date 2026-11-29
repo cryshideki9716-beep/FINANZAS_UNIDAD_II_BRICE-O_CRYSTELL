@@ -21,3 +21,7 @@ Salidas: /mnt/data/FINANZAS_UNIDAD_II_CARPETA_MAESTRA/salidas/analisis_integrado
 2026-11-25T04:07:51.893223+00:00 | BCRP PD12301MD: 1501 fechas válidas, 72 meses (ultimo)
 2026-11-25T04:08:44.852641+00:00 | SBS verificada: 72 XLSX, 310046 filas diarias únicas, 15423 ISIN-mes no clasificados; 22 ISIN con nombres ambiguos
 2026-11-25T04:08:45.012646+00:00 | RECONSTRUCCIÓN PROVISIONAL: panel ISIN-mes=15423, meses coincidentes=72/72, ISIN sin clasificar=1293
+2026-11-29T07:52:56.519554+00:00 | API BCRP serie=PN07804NM HTTP=200 bytes=878 url=https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN07804NM/json/2025-1/2025-12
+2026-11-29T07:52:56.525889+00:00 | Crudo guardado BCRP_PN07804NM_2025.json | bytes=878 SHA256=a941a82901032dab24fd5ebb121b23f5943342871980a179ed96d95b5b1efe50
+2026-11-29T07:52:56.527191+00:00 | API BCRP X1 OK: 12 meses. Archivo=C:\Users\Crystell\Desktop\FINANZAS_ENTREGA_GITHUB\03_BASE_DATOS_Y_CODIGO_BRICENO_LEON_CRYSTELL_HIDEKI\datos_crudos\BCRP_PN07804NM_2025.json
+2026-11-29T07:52:56.529065+00:00 | Extracción API finalizada correctamente.

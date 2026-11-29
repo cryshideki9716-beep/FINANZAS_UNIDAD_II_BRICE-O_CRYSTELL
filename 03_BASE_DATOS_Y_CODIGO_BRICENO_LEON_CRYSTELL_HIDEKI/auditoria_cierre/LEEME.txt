@@ -1,0 +1,6 @@
+CONTROL DE CIERRE — CARPETA 3
+Copiar la carpeta auditoria_cierre dentro de 03_BASE_DATOS_Y_CODIGO_BRICENO_LEON_CRYSTELL_HIDEKI del repositorio local FINANZAS_ENTREGA_GITHUB. No reemplazar archivos anteriores.
+Desde la carpeta 03 ejecutar: python auditoria_cierre/verificar_reproduccion.py
+Utiliza copias de los motores previamente desarrollados, en un directorio temporal; no descarga nada ni modifica los crudos ni el panel entregado. Genera un nuevo directorio en salidas con evidencia de ejecución y resultados. Si falla, conservar el log y revisar el error. Requiere las bibliotecas de análisis ya instaladas (pandas, numpy, statsmodels, matplotlib).
+PRUEBA REAL: se ejecutó con los respaldos disponibles, no con una clonación fresca del repositorio publicado. Se reprodujo el SHA-256 del panel, 1081 filas, 17 ISIN, 72 meses, 70 observaciones de regresión, R2 ajustado B 0.629217472767837.
+PENDIENTES: consolidación de 02 y 03 principales; revisión del README y nombres CSV exigidos; verificación de fechas, encabezados, logs, dependencias y resultados completos; cotejo oficial de 10 observaciones y vigencia documental de ISIN; extracción en vivo. El paquete no acredita permisos de redistribución. No publicar automáticamente los motores (contienen identificación académica) ni nuevos reportes sin revisión de privacidad y derechos. Mantener el respaldo intacto.

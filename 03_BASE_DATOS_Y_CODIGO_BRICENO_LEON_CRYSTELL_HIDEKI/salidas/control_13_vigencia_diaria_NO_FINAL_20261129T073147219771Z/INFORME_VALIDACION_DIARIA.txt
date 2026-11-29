@@ -1,0 +1,10 @@
+CONTROL 13 - NO FINAL
+Libros auditados: 72
+ISIN con registros: 17/17
+Filas originales seleccionadas por ISIN: 23310
+Filas con incidencias: 6
+Motivos: {'PLAZO_NO_POSITIVO_SBS': 6, 'FECHA_EN_O_POSTERIOR_VENCIMIENTO_REFERENCIA': 6, 'VENCIMIENTO_DIFERENTE_REFERENCIA': 1}
+Claves panel: 1081
+Claves recalculadas: 1081
+Claves con diferencias: 0
+No certifica vigencia juridica, saldo ni consulta externa en vivo.

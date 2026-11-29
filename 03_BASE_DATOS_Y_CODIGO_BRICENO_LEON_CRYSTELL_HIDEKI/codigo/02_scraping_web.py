@@ -559,5 +559,13 @@ def main():
         mostrar_inventario_local()
 
 
+# INTEGRACION_CIERRE_20261129
+if __name__ == '__main__':
+    import sys as _sys_cierre
+    if '--lote-sbs' in _sys_cierre.argv[1:]:
+        from cierre_integrado import ejecutar_lote
+        ejecutar_lote(_sys_cierre.argv[1:])
+        raise SystemExit(0)
+
 if __name__ == '__main__':
     main()

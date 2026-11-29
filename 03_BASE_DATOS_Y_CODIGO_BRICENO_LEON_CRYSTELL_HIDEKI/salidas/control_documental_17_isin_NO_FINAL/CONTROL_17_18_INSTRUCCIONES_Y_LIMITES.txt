@@ -1,0 +1,27 @@
+FINANZAS UNIDAD II - CONTROLES 17 Y 18 (NO FINAL)
+Fecha: 26/11/2026
+
+CONTROL 17: CONTROL_17_COTEJO_FUENTES_17_ISIN_NO_FINAL.csv
+- 14 ISIN Pluz cotejados con la lista pública del emisor (enero 2025, página 1).
+- 3 ISIN ENGIE/Luz del Sur/UNACEM cotejados con BVL, junio de 2021.
+- La matriz NO certifica la titularidad contractual de obligaciones tras reorganizaciones.
+- La matriz original de 17 ISIN NO debe sobrescribirse ni etiquetarse como completamente validada.
+
+CONTROL 18: 18_auditoria_final_entrega_NO_FINAL.py
+- Inspecciona existencia y conteos de archivos locales, historias reales de git, y deja pendientes explícitos.
+- No modifica los datos SBS o las regresiones. Crea únicamente su subcarpeta de auditoría.
+- Resultados deben revisarse para resolver diferencias de organización de directorios.
+- Verificar manualmente tres fechas Git con cambios sustantivos, y que cada una sea real.
+
+COMANDOS POWERSHELL (desde la raíz del proyecto):
+$dest = '.\salidas\control_documental_17_isin_NO_FINAL'
+Copy-Item "$env:USERPROFILE\Downloads\CONTROL_17_COTEJO_FUENTES_17_ISIN_NO_FINAL.csv" $dest -Force
+Copy-Item "$env:USERPROFILE\Downloads\18_auditoria_final_entrega_NO_FINAL.py" '.\codigo\auxiliares\18_auditoria_final_entrega_NO_FINAL.py' -Force
+python '.\codigo\auxiliares\18_auditoria_final_entrega_NO_FINAL.py'
+
+FUENTES PRIMARIAS:
+Pluz: https://www.pluz.pe/content/dam/distribuidora-per%C3%BA-rebranding/documentos-pluz/inversionistas/entrega-de-bonos-y-otros-titulos/Bonos%20Corporativos%20Vigentes%20-%20Pluz%20Energia%20Per%C3%BA%20Enero%202025.pdf
+BVL: https://documents.bvl.com.pe/pubdif/infmen/202106c2.htm
+SMV - UNACEM reorganización: https://www.smv.gob.pe/ConsultasP8/temp/HdI%20Reorganizacion%20societaria%20-%20EEFF%20apertura.pdf
+
+NO DECLARAR 100 %: obligaciones UNACEM y recompra, inconsistencia de vencimiento SBS 14-10-2024, verificación de historial Git (tres días reales), decisión inferencial final siguen requiriendo evaluación.

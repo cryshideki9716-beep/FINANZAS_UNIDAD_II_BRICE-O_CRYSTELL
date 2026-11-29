@@ -1,3 +1,7 @@
+# Briceño León Crystell Hideki
+# Matrícula: 2024200485D
+# Tema 93: Financiamiento bancario frente al mercado de capitales
+# Fecha de extracción: automática en log_ejecucion.txt (UTC)
 # Finanzas I — Unidad II. Auditoría de DESCARGAS NUEVAS SBS (2020-2025).
 # No descarga nada, no copia ni reescribe originales, no genera datos económicos.
 # El objetivo es generar un inventario verificable de los 72 archivos obtenidos programáticamente.

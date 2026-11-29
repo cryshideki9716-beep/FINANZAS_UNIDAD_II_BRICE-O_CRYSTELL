@@ -1,0 +1,8 @@
+CONTROL DOCUMENTAL NO FINAL
+Fecha UTC: 2026-11-26T05:33:29.094122+00:00
+ISIN: 17
+Observaciones ISIN-mes: 1081
+Enlaces de referencia distintos: 5
+ISIN validados individualmente por este script: 0
+Importante: comprueba estructura, NO consulta los enlaces ni valida documentos.
+La muestra sigue siendo PRELIMINAR.

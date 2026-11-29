@@ -1,0 +1,43 @@
+FINANZAS I - UNIDAD II - TEMA 93
+CONTROL 11: ACTA DE CIERRE DOCUMENTAL Y METODOLOGICO (NO FINAL)
+Fecha UTC: 2026-11-24T14:57:18.769031+00:00
+
+1. PROTECCION DE LA FUENTE
+Este script NO descarga SBS, NO altera datos, NO ejecuta regresiones.
+Los 72 meses y los 1081 registros ISIN-mes corresponden a etapas previas.
+
+2. CLASIFICACION
+17 ISIN inventariados; 14 ENEL/PLUZ, 1 ENGIE, 1 LUZ DEL SUR, 1 UNACEM.
+ENEL y PLUZ se manejan como un mismo emisor por cambio de denominacion.
+El inventario registra las fuentes de identificacion del tipo de instrumento.
+No basta para certificar vigencia diaria ni todos los saldos en circulacion.
+UNACEM: hubo recompra/redencion PARCIAL de 8237 bonos en noviembre de 2021,
+no prueba de cancelacion total; validar vigencia/saldo en el periodo posterior.
+
+3. REGLA DE COBERTURA
+Serie principal PROPUESTA: incluir todas las valorizaciones SBS publicadas del mes,
+incluidas fechas marcadas como feriados, SIN afirmar negociacion en esos dias.
+Sensibilidad: comparar con la cobertura historica de archivos antiguos.
+Cambios detectados en Control 02: 224 ISIN-mes de 15 meses, pendientes de una
+justificacion externa sobre la naturaleza de esas valorizaciones.
+
+4. PONDERACION
+Serie principal PROPUESTA: promedio con mismo peso por emisor de ENEL/PLUZ,
+ENGIE y Luz del Sur durante 72 meses; promedio de bonos dentro de cada emisor.
+UNACEM se conserva en el panel de 17 ISIN, NO en la serie equilibrada principal.
+Limitacion: solo tres emisores del sector energia; no representa todo el mercado.
+
+5. MODELO ECONOMETRICO
+Candidato: Modelo B, primeras diferencias y rezago de delta Y, 70 meses.
+Escenarios de robustez del Control 10 leidos: 3 (se esperaban 3).
+No corresponde presentar estos coeficientes como efectos causales.
+BP significativo en las tres variantes: usar y documentar inferencia HAC con
+sus supuestos; no afirmar que HAC elimina endogeneidad ni no estacionariedad.
+La clasificacion de X1 como I(0)/I(1)/otro sigue incierta bajo las pruebas usadas.
+
+6. DECISION
+ESTADO: NO FINAL.
+NO ejecutar 04_analisis.py ni publicar un Colab final sin: (a) validar saldo/
+vigencia UNACEM o restringir sus conclusiones, (b) revisar documentalmente
+la cobertura en feriados y (c) documentar interpretacion y limites del modelo.
+Las fuentes se guardan en fuentes_referencia.json.

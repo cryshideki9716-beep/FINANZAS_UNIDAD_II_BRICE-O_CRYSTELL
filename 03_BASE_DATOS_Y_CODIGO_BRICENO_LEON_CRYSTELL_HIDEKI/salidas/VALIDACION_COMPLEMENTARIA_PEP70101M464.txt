@@ -1,0 +1,14 @@
+﻿VALIDACION DOCUMENTAL COMPLEMENTARIA
+ISIN: PEP70101M464
+Nemónico: EDEL4BC5A
+Emisor: ENEL DISTRIBUCION / PLUZ
+Clasificacion: Bono corporativo
+Moneda: PEN
+Emision: 2010-08-06
+Vencimiento: 2020-08-06
+Monto emitido: 30000000 PEN
+Tasa: 7.4375%
+Fuente: Programa de Bonos Corporativos PLUZ
+Actualizacion del documento: 2025-06-30
+Resultado: COINCIDENCIA DOCUMENTAL DEL VENCIMIENTO
+Coincide con SBS y fecha de retiro BVL.

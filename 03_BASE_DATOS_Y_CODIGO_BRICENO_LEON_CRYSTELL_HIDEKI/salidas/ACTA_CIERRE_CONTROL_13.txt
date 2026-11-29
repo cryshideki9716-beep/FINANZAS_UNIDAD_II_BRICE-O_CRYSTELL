@@ -1,0 +1,21 @@
+﻿CONTROL 13 - ACTA DE CIERRE TECNICO
+Periodo: 2020-2025
+Archivos SBS auditados: 72
+ISIN examinados: 17
+Registros originales examinados: 23310
+Registros con incidencias: 6
+Registros excluidos por plazo no positivo: 6
+Observaciones ISIN-mes reproducidas: 1081
+Diferencias con el panel: 0
+
+Cinco incidencias corresponden al dia de vencimiento.
+El ISIN PEP70101M670 presenta una diferencia de dos dias
+entre el vencimiento SBS y la referencia documental.
+Su causa operativa permanece sin confirmacion documental.
+
+Las seis exclusiones son coherentes con el criterio
+metodologico de plazo restante estrictamente positivo.
+
+RESULTADO: CONTROL NUMERICO Y TEMPORAL SATISFACTORIO.
+No implica certificacion juridica integral de los bonos.
+No se requiere modificar el panel por estas incidencias.

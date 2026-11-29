@@ -445,6 +445,14 @@ def reconstruir_sbs_verificado():
         print("OBSERVACIONES: 1081")
 
 
+# INTEGRACION_CIERRE_20261129
+if __name__ == '__main__':
+    import sys as _sys_cierre
+    if '--reconstruir-entrega' in _sys_cierre.argv[1:]:
+        from cierre_integrado import reconstruir
+        reconstruir(_sys_cierre.argv[1:])
+        raise SystemExit(0)
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--final', action='store_true',
