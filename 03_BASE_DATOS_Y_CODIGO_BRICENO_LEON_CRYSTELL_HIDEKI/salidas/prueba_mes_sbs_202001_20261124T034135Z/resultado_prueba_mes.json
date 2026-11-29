@@ -1,0 +1,31 @@
+{
+  "fecha_ejecucion_utc": "20261124T034135Z",
+  "fuente_oficial": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/VectorPrecios/ConsultaHistorica",
+  "periodo": "2020-01",
+  "fecha_inicio": "01/01/2020",
+  "fecha_fin": "31/01/2020",
+  "moneda": "Soles",
+  "alcance": "UNA descarga mensual NUEVA; NO acredita descargas antiguas",
+  "respuestas_relevantes": [
+    {
+      "http": 200,
+      "url": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/ExportarListadoHistoricoVectorPrecios",
+      "tipo": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    }
+  ],
+  "bloqueos": [],
+  "descargas": [
+    {
+      "nombre_servidor": "reporte.xlsx",
+      "archivo_local": "SBS_NUEVA_PRUEBA_202001_Soles.xlsx",
+      "bytes": 749276,
+      "sha256": "9acb685fb9b5ce6113b251b62a736f303fae901714a74602601578753a3b47c1",
+      "url_descarga_transitoria": "blob:https://www.sbs.gob.pe/b045d021-9af0-4c75-b775-9505bad812bf",
+      "xlsx_valido": true,
+      "filas_hoja_incluyendo_encabezados": 5530,
+      "filas_de_datos_estimadas": 5528
+    }
+  ],
+  "estado": "DESCARGA MENSUAL NUEVA COMPLETADA; pendiente cotejo contra antiguos",
+  "http_pagina": 200
+}

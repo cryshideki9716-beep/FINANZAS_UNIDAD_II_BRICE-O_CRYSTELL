@@ -1,0 +1,52 @@
+{
+  "estado": "REVALIDACION_LOCAL_APROBADA_CON_INCIDENCIAS",
+  "fecha_revision_utc": "2026-11-24T04:39:33.692103+00:00",
+  "evidencia_original_sin_modificar": "SBS_NUEVA_202108_evidencia.json",
+  "error_original": "ValueError: ISIN o TIR vacío en fila 2919",
+  "alertas_bcrp_sin_isin": [
+    {
+      "fila_excel": "2919",
+      "fecha": "19/08/2021",
+      "nemonico": "CV18NOV21A",
+      "emisor": "BCRP",
+      "tir": "0.750",
+      "incidencia": "ISIN no informado por SBS"
+    },
+    {
+      "fila_excel": "3146",
+      "fecha": "20/08/2021",
+      "nemonico": "CV18NOV21A",
+      "emisor": "BCRP",
+      "tir": "0.750",
+      "incidencia": "ISIN no informado por SBS"
+    },
+    {
+      "fila_excel": "3147",
+      "fecha": "20/08/2021",
+      "nemonico": "CV18NOV21B",
+      "emisor": "BCRP",
+      "tir": "0.500",
+      "incidencia": "ISIN no informado por SBS"
+    }
+  ],
+  "manifiesto": {
+    "fecha_ejecucion_utc": "2026-11-24T04:33:08Z",
+    "periodo": "2021-08",
+    "fecha_inicio": "01/08/2021",
+    "fecha_fin": "31/08/2021",
+    "moneda": "Soles",
+    "archivo_relativo": "descargas_nuevas_bonos_sbs/SBS_NUEVA_202108_Soles.xlsx",
+    "bytes": 682859,
+    "sha256": "2cd684b92741df9d375d91506c4ef8603f8e9546f1ca75920dd53792a1c3353a",
+    "filas_datos": 4927,
+    "fechas_cotizadas": 22,
+    "isines_distintos": 252,
+    "http_pagina": 200,
+    "http_exportacion": 200,
+    "url_pagina": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/VectorPrecios/ConsultaHistorica",
+    "url_exportacion": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/ExportarListadoHistoricoVectorPrecios",
+    "metodo": "playwright_descarga_programatica_nueva",
+    "nota_procedencia": "Descarga realizada anteriormente por 02e, que se detuvo al validar. Revalidación LOCAL con incidencia; se conserva evidencia DETENIDA original. Filas BCRP sin ISIN: 3. No acredita archivos históricos anteriores."
+  },
+  "advertencia": "El XLSX se conservó intacto. La revalidación no prueba el origen de los 84 archivos antiguos, solo acredita la descarga NUEVA documentada."
+}

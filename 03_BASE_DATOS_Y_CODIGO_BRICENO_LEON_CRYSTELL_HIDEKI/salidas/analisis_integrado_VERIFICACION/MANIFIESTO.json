@@ -1,0 +1,12 @@
+{
+  "fecha_utc": "2026-11-28T04:38:33.788794+00:00",
+  "fuente_panel": "salidas\\reconstruccion_nueva_SBS_NO_FINAL\\panel_17_isin_SBS_NUEVA_NO_FINAL.csv",
+  "sha256_panel": "046f1afbcb5ec4323c2ab81b0d1bfeee256b22821f285a4c4fdcb8bbd1d3f19f",
+  "escenario": "cobertura_nueva_SBS_RECONSTRUIDA",
+  "registros_panel": 1081,
+  "numero_ISIN": 17,
+  "meses": 72,
+  "meses_regresion": 70,
+  "R2_ajustado_B": 0.629217472767837,
+  "advertencia": "Panel SBS reconstruido nuevo: serie principal propuesta, aún sujeta a validación documental."
+}

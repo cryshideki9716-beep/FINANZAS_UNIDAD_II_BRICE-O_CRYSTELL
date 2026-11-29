@@ -1,0 +1,19 @@
+{
+  "periodo": "2021-08",
+  "fecha_ejecucion_utc": "2026-11-24T04:33:08Z",
+  "fecha_inicio": "01/08/2021",
+  "fecha_fin": "31/08/2021",
+  "moneda": "Soles",
+  "fuente": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/VectorPrecios/ConsultaHistorica",
+  "estado": "DETENIDA",
+  "respuestas": [
+    {
+      "http": 200,
+      "url": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/ExportarListadoHistoricoVectorPrecios",
+      "tipo": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    }
+  ],
+  "bloqueos": [],
+  "http_pagina": 200,
+  "error": "ValueError: ISIN o TIR vacío en fila 2919"
+}

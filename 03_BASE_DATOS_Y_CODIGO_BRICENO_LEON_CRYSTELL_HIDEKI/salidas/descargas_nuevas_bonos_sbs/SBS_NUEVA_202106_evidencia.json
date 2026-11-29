@@ -1,0 +1,38 @@
+{
+  "periodo": "2021-06",
+  "fecha_ejecucion_utc": "2026-11-24T04:25:41Z",
+  "fecha_inicio": "01/06/2021",
+  "fecha_fin": "30/06/2021",
+  "moneda": "Soles",
+  "fuente": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/VectorPrecios/ConsultaHistorica",
+  "estado": "DESCARGA NUEVA VERIFICADA",
+  "respuestas": [
+    {
+      "http": 200,
+      "url": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/ExportarListadoHistoricoVectorPrecios",
+      "tipo": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    }
+  ],
+  "bloqueos": [],
+  "http_pagina": 200,
+  "resultado": {
+    "fecha_ejecucion_utc": "2026-11-24T04:25:41Z",
+    "periodo": "2021-06",
+    "fecha_inicio": "01/06/2021",
+    "fecha_fin": "30/06/2021",
+    "moneda": "Soles",
+    "archivo_relativo": "descargas_nuevas_bonos_sbs/SBS_NUEVA_202106_Soles.xlsx",
+    "bytes": 724950,
+    "sha256": "9ac15ba0f04fc51d85b4210bcc138b162c130566e897d558648494007d42efe9",
+    "filas_datos": 5278,
+    "fechas_cotizadas": 22,
+    "isines_distintos": 258,
+    "http_pagina": 200,
+    "http_exportacion": 200,
+    "url_pagina": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/VectorPrecios/ConsultaHistorica",
+    "url_exportacion": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/ExportarListadoHistoricoVectorPrecios",
+    "metodo": "playwright_descarga_programatica_nueva",
+    "nota_procedencia": "Solo acredita ESTA descarga nueva; no acredita archivos preexistentes"
+  },
+  "nombre_servidor": "reporte.xlsx"
+}

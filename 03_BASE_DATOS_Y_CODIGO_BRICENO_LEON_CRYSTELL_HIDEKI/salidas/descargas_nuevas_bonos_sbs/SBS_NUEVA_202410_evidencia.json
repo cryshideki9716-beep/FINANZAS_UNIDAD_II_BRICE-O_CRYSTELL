@@ -1,0 +1,39 @@
+{
+  "periodo": "2024-10",
+  "fecha_ejecucion_utc": "2026-11-24T05:59:49Z",
+  "fecha_inicio": "01/10/2024",
+  "fecha_fin": "31/10/2024",
+  "moneda": "Soles",
+  "fuente": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/VectorPrecios/ConsultaHistorica",
+  "estado": "DESCARGA NUEVA VERIFICADA",
+  "respuestas": [
+    {
+      "http": 200,
+      "url": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/ExportarListadoHistoricoVectorPrecios",
+      "tipo": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    }
+  ],
+  "bloqueos": [],
+  "http_pagina": 200,
+  "alertas_bcrp_sin_isin": [],
+  "resultado": {
+    "fecha_ejecucion_utc": "2026-11-24T05:59:49Z",
+    "periodo": "2024-10",
+    "fecha_inicio": "01/10/2024",
+    "fecha_fin": "31/10/2024",
+    "moneda": "Soles",
+    "archivo_relativo": "descargas_nuevas_bonos_sbs/SBS_NUEVA_202410_Soles.xlsx",
+    "bytes": 562320,
+    "sha256": "28e47639d956199e49d841f19b6f25cec1627c868af88d86ad698896e13751ae",
+    "filas_datos": 4229,
+    "fechas_cotizadas": 23,
+    "isines_distintos": 197,
+    "http_pagina": 200,
+    "http_exportacion": 200,
+    "url_pagina": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/VectorPrecios/ConsultaHistorica",
+    "url_exportacion": "https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/ExportarListadoHistoricoVectorPrecios",
+    "metodo": "playwright_descarga_programatica_nueva",
+    "nota_procedencia": "Solo acredita ESTA descarga nueva; no acredita archivos preexistentes. Filas BCRP con ISIN vacío conservadas: 0."
+  },
+  "nombre_servidor": "reporte.xlsx"
+}
