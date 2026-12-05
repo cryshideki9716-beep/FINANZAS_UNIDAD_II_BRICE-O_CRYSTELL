@@ -1,3 +1,8 @@
+# BRICEÑO LEÓN CRYSTELL HIDEKI
+# Matricula: 2024200485D
+# Tema 93: Financiamiento bancario frente al mercado de capitales
+# Fecha de extraccion: consultar manifiestos originales y log_ejecucion.txt (UTC).
+
 """Control 13: auditoría local de fechas, moneda y reproducción mensual Y/X2.
 No descarga ni modifica fuentes, panel o regresiones. No certifica saldo vivo.
 """

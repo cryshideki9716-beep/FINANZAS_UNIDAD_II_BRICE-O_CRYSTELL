@@ -1,4 +1,4 @@
-﻿# FINANZAS I — UNIDAD II — TEMA 93
+# FINANZAS I — UNIDAD II — TEMA 93
 
 ## Financiamiento bancario frente al mercado de capitales en el Perú, 2020–2025
 
@@ -214,3 +214,114 @@ El historial de commits corresponde a fechas reales de trabajo.
 Antes de publicar, revisar datos personales, credenciales y permisos de redistribución de documentos y archivos de terceros.
 
 Proyecto académico — UNCP — Facultad de Economía — Finanzas I — Unidad II — 2026-II.
+
+
+## 16. Integridad de la base entregada
+
+- Archivo: datos_procesados/datos_procesados_2024200485D.csv
+- SHA-256: 046f1afbcb5ec4323c2ab81b0d1bfeee256b22821f285a4c4fdcb8bbd1d3f19f
+- Base conservada sin modificaciones.
+- Dependencias consolidadas en requirements.txt.
+- El listado consolidado complementa el entorno historico de la seccion 6.
+- La instalacion en un entorno limpio requiere una prueba independiente.
+
+- Registro de incidencias y limitaciones: incidencias_fuente.md
+
+
+## 17. Exportacion complementaria de datos crudos
+
+- Script: codigo/05_exportar_datos_crudos.py
+- Archivo: datos_crudos/datos_crudos_2024200485D.csv
+- Archivos XLSX SBS: 72.
+- Archivos JSON BCRP: 14.
+- Filas SBS exportadas: 311282.
+- Periodos BCRP exportados: 3276.
+- Registros de metadatos: 14.
+- Total de registros: 314572.
+- SHA-256: 22a89342245929815d32d89f0b12d94f3c6c367ffc05bd1f8ba09f7ea5602058
+- Tamano MiB: 105.17
+
+El CSV es una representacion complementaria de los originales
+XLSX y JSON, no una descarga CSV nativa.
+Incluye encabezados, metadatos y registros de origen.
+Los 84 XLS historicos se conservan como respaldo independiente.
+No se aplican filtros economicos ni imputaciones.
+
+Generacion local, sin Internet:
+
+    python codigo/05_exportar_datos_crudos.py
+
+El exportador protege el CSV existente contra sobreescritura.
+Para regenerarlo, utilizar una copia de prueba sin dicho CSV.
+
+## 18. Parametros temporales
+
+FECHA_INICIO = 2020-01-01
+FECHA_CORTE = 2025-12-31
+
+Los scripts 01 y 03 importan estas constantes desde codigo/comun.py.
+Los scripts 02 y 04 declaran los mismos limites temporales.
+No se utilizan fechas dinamicas para definir el periodo de estudio.
+
+## 19. Control documental
+
+- Diccionario actualizado para las 10 columnas.
+- Registro de incidencias: incidencias_fuente.md.
+- Se mantienen las limitaciones de certificacion documental externa.
+- La base econometrica original permanece sin modificaciones.
+
+
+## 20. Verificacion final en Windows
+
+Fecha de comprobacion: 05/12/2026.
+Python: 3.14.0.
+
+- Instalacion independiente de las 13 dependencias: OK.
+- Compatibilidad e importaciones: OK.
+- Auditoria SBS: 72 de 72 meses.
+- Panel reconstruido: 1081 observaciones.
+- Instrumentos: 17 ISIN.
+- Cobertura: 72 meses.
+- Observaciones de regresion: 70.
+- R2 ajustado del modelo B: 0.629217472767837.
+- SHA-256 del panel reconstruido: identico al entregado.
+- Reconstruccion sin panel historico anterior: OK.
+- Nuevas descargas de datos financieros: ninguna.
+
+Evidencias:
+
+- salidas/REPRODUCCION_FINAL_WINDOWS_20261205/
+- salidas/REPRODUCCION_SIN_PANEL_HISTORICO_20261205/
+
+Reproduccion local:
+
+    python auditoria_cierre/verificar_reproduccion.py
+
+La instalacion limpia y la reproduccion local fueron satisfactorias.
+Se mantienen las limitaciones de certificacion documental externa,
+cotejo oficial en vivo y acreditacion de fechas originales de extraccion.
+
+Los resultados econometricos originales no fueron modificados.
+
+
+## 21. Evidencias de demostracion
+
+Extracciones programaticas realizadas el 29/11/2026:
+
+- BCRP: salidas/DEMO_BCRP_EN_VIVO/
+- SBS: salidas/DEMO_SBS_EN_VIVO/
+
+Los archivos de demostracion se conservan por separado.
+No intervienen en la reconstruccion de la base econometrica.
+
+## 22. Descarga del repositorio con Git LFS
+
+El CSV complementario de datos crudos se administra mediante Git LFS.
+
+Despues de clonar el repositorio, ejecutar:
+
+    git lfs install
+    git lfs pull
+
+Comprobar el SHA-256 del CSV antes de utilizarlo.
+El ZIP academico debe contener el archivo completo, no el puntero LFS.

@@ -1,0 +1,23 @@
+RECONSTRUCCION CONTROLADA SBS + BCRP (PROVISIONAL; NO APTO PARA REGRESION FINAL)
+Ejecutado UTC: 2026-12-05T06:11:55.407001+00:00
+72 XLSX nuevos autentificados por 02g: SI
+Filas brutas XLSX inspeccionadas: 311138
+Registros BCRP con ISIN ausente (fuera de la muestra): 3
+ISIN distintos en panel reconstruido: 17
+ISIN-mes: 1081
+Meses con datos: 72
+Cotizaciones seleccionadas válidas: 23304
+Incidencias de vencimiento/TIR que requieren revisión: 0
+Participación de filas ISIN-mes por emisor:
+  ENEL DISTRIBUCIÓN / PLUZ ENERGÍA: 898 (83.07%)
+  ENGIE ENERGÍA PERÚ: 72 (6.66%)
+  LUZ DEL SUR: 72 (6.66%)
+  UNACEM: 39 (3.61%)
+
+OBSERVACIONES METODOLOGICAS OBLIGATORIAS:
+X1, X3 y X4 son 72 valores mensuales BCRP; repetirlos por ISIN NO crea 1,081 periodos independientes.
+La serie igual-peso ISIN da mayor peso a emisores que tienen más bonos.
+La serie igual-peso emisor corrige ese mecanismo de ponderación, pero NO resuelve automáticamente representatividad.
+Hay que revisar valorizaciones en feriados y diferencias de cobertura frente a los reportes historicos.
+La clasificacion corporativa depende de la documentacion por ISIN en 06; NO se vuelve oficial solo por el recuento.
+Este script no acredita retroactivamente los 84 XLS anteriores ni genera regresiones definitivas.

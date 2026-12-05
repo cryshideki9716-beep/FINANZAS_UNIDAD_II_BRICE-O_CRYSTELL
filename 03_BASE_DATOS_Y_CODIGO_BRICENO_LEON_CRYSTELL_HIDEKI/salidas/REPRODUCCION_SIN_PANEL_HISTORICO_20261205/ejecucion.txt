@@ -1,0 +1,92 @@
+2026-12-05T06:11:16.243511+00:00 | X1 API PN07804NM: 72 meses reales, sin nulos
+2026-12-05T06:11:16.364607+00:00 | BCRP PD31893DD: 1482 fechas válidas, 72 meses (media)
+2026-12-05T06:11:16.490423+00:00 | BCRP PD12301MD: 1501 fechas válidas, 72 meses (ultimo)
+
+Auditoría de archivos de origen: 72/72 OK (SHA-256 y HTTP)
+2020-01 | 5528 filas XLSX | 22 fechas
+2020-02 | 5057 filas XLSX | 20 fechas
+2020-03 | 5512 filas XLSX | 22 fechas
+2020-04 | 5361 filas XLSX | 22 fechas
+2020-05 | 5077 filas XLSX | 21 fechas
+2020-06 | 5385 filas XLSX | 22 fechas
+2020-07 | 5535 filas XLSX | 23 fechas
+2020-08 | 4849 filas XLSX | 21 fechas
+2020-09 | 5100 filas XLSX | 22 fechas
+2020-10 | 5249 filas XLSX | 22 fechas
+2020-11 | 4970 filas XLSX | 21 fechas
+2020-12 | 4981 filas XLSX | 22 fechas
+2021-01 | 4476 filas XLSX | 20 fechas
+2021-02 | 4624 filas XLSX | 20 fechas
+2021-03 | 5524 filas XLSX | 23 fechas
+2021-04 | 5356 filas XLSX | 22 fechas
+2021-05 | 5030 filas XLSX | 21 fechas
+2021-06 | 5278 filas XLSX | 22 fechas
+2021-07 | 5177 filas XLSX | 22 fechas
+2021-08 | 4927 filas XLSX | 22 fechas
+2021-09 | 5053 filas XLSX | 22 fechas
+2021-10 | 4761 filas XLSX | 21 fechas
+2021-11 | 4881 filas XLSX | 22 fechas
+2021-12 | 4941 filas XLSX | 23 fechas
+2022-01 | 4494 filas XLSX | 21 fechas
+2022-02 | 4469 filas XLSX | 20 fechas
+2022-03 | 5118 filas XLSX | 23 fechas
+2022-04 | 4562 filas XLSX | 21 fechas
+2022-05 | 4637 filas XLSX | 22 fechas
+2022-06 | 4442 filas XLSX | 22 fechas
+2022-07 | 4111 filas XLSX | 21 fechas
+2022-08 | 4414 filas XLSX | 23 fechas
+2022-09 | 4272 filas XLSX | 22 fechas
+2022-10 | 4041 filas XLSX | 21 fechas
+2022-11 | 4155 filas XLSX | 22 fechas
+2022-12 | 4056 filas XLSX | 22 fechas
+2023-01 | 4094 filas XLSX | 22 fechas
+2023-02 | 3845 filas XLSX | 20 fechas
+2023-03 | 4548 filas XLSX | 23 fechas
+2023-04 | 3759 filas XLSX | 20 fechas
+2023-05 | 4051 filas XLSX | 23 fechas
+2023-06 | 3678 filas XLSX | 22 fechas
+2023-07 | 3450 filas XLSX | 21 fechas
+2023-08 | 3807 filas XLSX | 23 fechas
+2023-09 | 3521 filas XLSX | 21 fechas
+2023-10 | 3878 filas XLSX | 22 fechas
+2023-11 | 3958 filas XLSX | 22 fechas
+2023-12 | 3621 filas XLSX | 20 fechas
+2024-01 | 4009 filas XLSX | 22 fechas
+2024-02 | 3788 filas XLSX | 21 fechas
+2024-03 | 3678 filas XLSX | 21 fechas
+2024-04 | 3822 filas XLSX | 22 fechas
+2024-05 | 4028 filas XLSX | 23 fechas
+2024-06 | 3480 filas XLSX | 20 fechas
+2024-07 | 4054 filas XLSX | 23 fechas
+2024-08 | 3972 filas XLSX | 22 fechas
+2024-09 | 3892 filas XLSX | 21 fechas
+2024-10 | 4229 filas XLSX | 23 fechas
+2024-11 | 3867 filas XLSX | 21 fechas
+2024-12 | 3824 filas XLSX | 21 fechas
+2025-01 | 3855 filas XLSX | 22 fechas
+2025-02 | 3413 filas XLSX | 20 fechas
+2025-03 | 3527 filas XLSX | 21 fechas
+2025-04 | 3668 filas XLSX | 22 fechas
+2025-05 | 3587 filas XLSX | 22 fechas
+2025-06 | 3407 filas XLSX | 21 fechas
+2025-07 | 3799 filas XLSX | 23 fechas
+2025-08 | 3479 filas XLSX | 21 fechas
+2025-09 | 3579 filas XLSX | 22 fechas
+2025-10 | 3734 filas XLSX | 23 fechas
+2025-11 | 3279 filas XLSX | 20 fechas
+2025-12 | 3555 filas XLSX | 22 fechas
+
+RECONSTRUCCION PROVISIONAL: 1081 filas ISIN-mes; 72 meses; 17 ISIN esperados
+Salida: C:\Users\Crystell\AppData\Local\Temp\finanzas_auditoria_m460dk1z\salidas\reconstruccion_nueva_SBS_NO_FINAL
+ATENCION: revisar incidencias, feriados y concentracion ANTES del analisis econometrico
+
+C:\Users\Crystell\AppData\Local\Temp\finanzas_auditoria_m460dk1z\codigo\04_analisis.py:87: FutureWarning: acorr_breusch_godfrey currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  'BG_p_lag3':float(acorr_breusch_godfrey(m,nlags=3)[1]),'BP_p':float(het_breuschpagan(m.resid,m.model.exog)[1])})
+C:\Users\Crystell\AppData\Local\Temp\finanzas_auditoria_m460dk1z\codigo\04_analisis.py:87: FutureWarning: acorr_breusch_godfrey currently returns a plain tuple whose length depends on the store argument. In release 0.16 or after July 2027, whichever is later, the default behavior will switch to always returning an LMTestResult NamedTuple. Set result_object=True to switch now, or result_object=False to keep the current behavior and silence this warning.
+  'BG_p_lag3':float(acorr_breusch_godfrey(m,nlags=3)[1]),'BP_p':float(het_breuschpagan(m.resid,m.model.exog)[1])})
+ANÁLISIS INTEGRADO EJECUTADO — VERIFICACIÓN
+Panel SBS reconstruido nuevo: serie principal propuesta, aún sujeta a validación documental.
+Panel: 1081 ISIN-mes / 17 ISIN; serie: 72 meses; modelos: 70 meses
+Modelo B R2 ajustado: 0.629217; BP p: 0.001866
+Salidas: C:\Users\Crystell\AppData\Local\Temp\finanzas_auditoria_m460dk1z\salidas\analisis_integrado_VERIFICACION
+

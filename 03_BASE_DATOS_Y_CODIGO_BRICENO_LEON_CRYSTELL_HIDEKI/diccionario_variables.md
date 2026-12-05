@@ -13,6 +13,7 @@ Los valores de tasas ya se expresan en unidades porcentuales: **6.50 representa 
 | X3_bono_soberano | Rendimiento de referencia de deuda soberana | Puntos porcentuales anuales | Mensual | PD31893DD | API BCRPData |
 | X4_tasa_referencia | Tasa de referencia del BCRP | Puntos porcentuales anuales | Mensual | PD12301MD | API BCRPData |
 | n_cotizaciones | Cantidad de registros/valorizaciones de origen utilizados | Conteo | ISIN-mes | Vector de valorización | SBS |
+| fuente_documental_url | Enlace de referencia documental del instrumento o emisor | URL | ISIN-mes | Documentos de emision y fuentes institucionales | BVL, SMV y emisores; sujeto a verificacion documental |
 
 **Integración:** periodo `mes` para X1, X3 y X4; par `mes + ISIN` en el panel de bonos. La serie principal agrega primero por emisor y después pondera por igual a ENEL/PLUZ, ENGIE y Luz del Sur.
 
@@ -23,3 +24,5 @@ Los valores de tasas ya se expresan en unidades porcentuales: **6.50 representa 
 - BCRPData — X3 (PD31893DD): https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD31893DD/json
 - BCRPData — X4 (PD12301MD): https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD12301MD/json
 - SBS — Portal institucional: https://www.sbs.gob.pe/
+
+- SBS - Vector historico de precios: https://www.sbs.gob.pe/app/pp/vectorprecios/n_vector_precios/VectorPrecios/ConsultaHistorica
